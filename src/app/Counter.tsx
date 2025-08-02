@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from "react";
-import { CounterDB, Counter } from "../db";
+import { CounterDB, Counter } from "@src/db";
 
 const CounterApp = () => {
   const [counters, setCounters] = useState<Counter[]>([]);

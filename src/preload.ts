@@ -1,5 +1,5 @@
 import { contextBridge, ipcRenderer } from "electron";
-import type { IpcChannels } from "./types/ipc";
+import type { IpcChannels } from "@src/types/ipc";
 
 // Type-safe IPC API
 const electronAPI = {

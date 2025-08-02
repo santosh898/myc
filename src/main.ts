@@ -1,7 +1,7 @@
 import { app, BrowserWindow, ipcMain } from "electron";
 import path from "node:path";
 import started from "electron-squirrel-startup";
-import { IpcChannels } from "./types/ipc";
+import { IpcChannels } from "@src/types/ipc";
 
 if (started) {
   app.quit();
