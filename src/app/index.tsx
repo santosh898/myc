@@ -1,6 +1,5 @@
 import { createRoot } from "react-dom/client";
+import CounterApp from "./Counter";
 
 const root = createRoot(document.body);
-root.render(
-  <h1 className="text-3xl font-bold hover:text-fuchsia-700"> Hello world! </h1>
-);
+root.render(<CounterApp />);

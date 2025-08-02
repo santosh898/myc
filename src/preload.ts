@@ -1,2 +1,20 @@
-// See the Electron documentation for details on how to use preload scripts:
-// https://www.electronjs.org/docs/latest/tutorial/process-model#preload-scripts
+import { contextBridge, ipcRenderer } from "electron";
+import type { IpcChannels } from "./types/ipc";
+
+// Type-safe IPC API
+const electronAPI = {
+  invoke: <T extends keyof IpcChannels>(
+    channel: T,
+    ...args: Parameters<IpcChannels[T]>
+  ) => {
+    return ipcRenderer.invoke(channel, ...args) as ReturnType<IpcChannels[T]>;
+  },
+};
+
+contextBridge.exposeInMainWorld("electronAPI", electronAPI);
+
+declare global {
+  interface Window {
+    electronAPI: typeof electronAPI;
+  }
+}
