@@ -1,5 +1,6 @@
+import "./styles/global.css";
 import { createRoot } from "react-dom/client";
-import CounterApp from "@/Counter";
+import App from "./App";
 
 const root = createRoot(document.body);
-root.render(<CounterApp />);
+root.render(<App />);
