@@ -1,0 +1,23 @@
+---
+alwaysApply: true
+---
+# Tech Stack Enforcement Rule
+
+The following technologies **must** be used and respected throughout the codebase:
+
+- **PNPM** as the default package manager
+- **Electron** with Electron Forge (for the main process and app packaging)
+- **React** (for the renderer process UI)
+- **Tailwind CSS** with **Shadcn UI** (for UI components and styling)
+- **Vercel AI SDK** (for communicating with LLMs)
+- **Neverthrow** (for error handling)
+- **PouchDB** (for database and offline capabilities; **PouchDB must only be used in the renderer process**)
+
+> **Strict Policy:**
+> - These core technologies are mandatory and must not be substituted or omitted.
+> - If code requires any technology **not listed above**, you must:
+>   1. Ask explicit permission from the user **before** generating code involving that technology.
+>   2. Provide a clear reason why the new technology is needed and why the requirement cannot be fulfilled with the above stack.
+>   3. Wait for user approval before proceeding.
+
+This rule applies to all TypeScript, JavaScript, and React files in the project.

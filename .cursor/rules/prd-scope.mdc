@@ -1,0 +1,14 @@
+---
+alwaysApply: true
+---
+
+# PRD Scope Enforcement Rule
+
+All features, workflows, and copy must strictly adhere to the requirements and scope defined in the [PRD.md](mdc:PRD.md) file. Do **not**:
+- Assume or invent new features, workflows, or copy not explicitly mentioned in the PRD or user request.
+- Build or implement anything outside the scope of the PRD or explicit user instructions.
+- Defer to the PRD and user request as the single source of truth for what should be built.
+
+> **If a feature, workflow, or copy is not present in the PRD or user request, it must not be built or assumed.**
+
+**If the user requests something that is out of scope of the PRD, you must warn the user and get explicit confirmation before proceeding to build or implement it.**

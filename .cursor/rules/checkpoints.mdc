@@ -1,0 +1,90 @@
+---
+alwaysApply: true
+description: Rule for updating checkpoints.md with project progress and architecture changes
+---
+
+# Checkpoints Update Rule
+
+## Overview
+This rule ensures that `[checkpoints.md](mdc:checkpoints.md)` is updated whenever there are significant changes to the codebase, architecture, or feature implementations.
+
+## When to Update Checkpoints
+
+Update `[checkpoints.md](mdc:checkpoints.md)` whenever:
+
+### Architecture Updates
+- New database schemas or models added
+- Changes to the tech stack or dependencies
+- New file structure or organization
+- Changes to build configuration
+- New IPC channels or communication patterns
+
+### Feature Implementation Status
+- New features completed
+- Features in progress (with current status)
+- Features started but not finished
+- Bug fixes or improvements to existing features
+
+### Development Progress
+- Major refactoring completed
+- Performance improvements
+- UI/UX changes
+- Integration work completed
+
+## Checkpoints.md Structure
+
+The checkpoints file should include:
+
+1. **Project Overview**
+   - Current project state
+   - Tech stack and architecture
+   - Key decisions made
+
+2. **Feature Status**
+   - Completed features
+   - In-progress features (with progress percentage)
+
+
+3. **Architecture Decisions**
+   - Database schema changes
+   - Component structure
+   - State management approach
+   - Build and deployment setup
+
+4. **Development Notes**
+   - Known issues or technical debt
+   - Performance considerations
+   - Security considerations
+   - Testing status
+
+5. **Next Steps**
+   - Immediate priorities
+   - Upcoming milestones
+   - Dependencies or blockers
+
+## Update Format
+
+When updating checkpoints, use this format:
+
+```markdown
+## [Date] - [Type of Update]
+
+### Changes Made
+- [Specific change 1]
+- [Specific change 2]
+
+### Current Status
+- [Feature/component] status: [Complete/In Progress/X% done]
+
+### Architecture Notes
+- [Any architectural decisions or changes]
+
+### Next Steps
+- [Immediate next actions]
+```
+
+## Integration with PRD
+
+Always reference the [PRD.md](mdc:PRD.md) when updating checkpoints to ensure alignment with project goals and scope. If any changes deviate from the PRD, this should be explicitly noted in the checkpoints.
+
+**Important:** The PRD is the source of truth for planning and requirements. Checkpoints should only track implementation progress, not planned features.
